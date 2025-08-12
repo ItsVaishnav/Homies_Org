@@ -1,0 +1,154 @@
+.main_body {
+    margin-top: 50px;
+}
+
+body{
+    background-color: #f4e7fc;
+}
+.heading_sec {
+    text-align: center;
+    padding: 20px;
+}
+
+/* Slider Styling */
+
+* {
+    box-sizing: border-box;
+}
+
+/* Position the image container (needed to position the left and right arrows) */
+.container {
+    position: relative;
+}
+
+/* Hide the images by default */
+.mySlides {
+    display: none;
+}
+
+/* Add a pointer when hovering over the thumbnail images */
+.cursor {
+    cursor: pointer;
+    height: 100%;
+}
+
+
+.img_ {
+    height: 300px;
+}
+
+/* Next & previous buttons */
+.prev,
+.next {
+    cursor: pointer;
+    position: absolute;
+    top: 40%;
+    width: auto;
+    padding: 16px;
+    margin-top: -50px;
+    color: white;
+    font-weight: bold;
+    font-size: 20px;
+    border-radius: 0 3px 3px 0;
+    user-select: none;
+    -webkit-user-select: none;
+}
+
+/* Position the "next button" to the right */
+.next {
+    right: 0;
+    border-radius: 3px 0 0 3px;
+}
+
+/* On hover, add a black background color with a little bit see-through */
+.prev:hover,
+.next:hover {
+    background-color: rgba(0, 0, 0, 0.8);
+}
+
+/* Number text (1/3 etc) */
+.numbertext {
+    color: #f2f2f2;
+    font-size: 12px;
+    padding: 8px 12px;
+    position: absolute;
+    top: 0;
+}
+
+/* Container for image text */
+.caption-container {
+    text-align: center;
+    background-color: #222;
+    padding: 2px 16px;
+    color: white;
+}
+
+.row:after {
+    content: "";
+    display: table;
+    clear: both;
+}
+
+/* Six columns side by side */
+.column {
+    float: left;
+    width: 19.99%;
+}
+
+/* Add a transparency effect for thumnbail images */
+.demo {
+    opacity: 0.6;
+}
+
+.active,
+.demo:hover {
+    opacity: 1;
+}
+
+
+/* Slider Styling end */
+
+
+.container{
+    width: 80%;
+}
+
+.center{
+    display: flex;
+    justify-content: space-evenly;
+}
+
+.details{
+    width: 80%;
+    padding: 30px;
+    background-color: #dcc4ec;
+    margin-bottom: 10px;
+}
+
+.parts_{
+    font-weight: bold;
+    margin: 10px 0px;
+}
+
+.upper{
+    padding: 10px 0px ;
+}
+
+.btnn{
+    margin-top: 10px;
+    padding: 10px 35px;
+    background-color: #6E00BE;
+    color: white;
+    font-weight: bold;
+    border: none;
+    border-radius: 25px;
+    cursor: pointer;
+}
+
+
+.orangered{
+    background-color: orangered;
+}
+/* #contactt{
+    visibility: hidden;
+} */

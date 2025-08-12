@@ -1,0 +1,134 @@
+*{
+    margin: 0px;
+    padding: 0px;
+}
+
+.main {
+    padding: 40px 0px;
+}
+
+.search {
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    width: 90vw;
+    margin: 20px auto;
+    padding: 5px;
+    color: #6E00BE;
+    border-radius: 50px;
+    font: 25px;
+    border: 1px solid purple;
+}
+
+.search button {
+    padding: 10px 35px;
+    background-color: #6E00BE;
+    color: white;
+    font-weight: bold;
+    border: none;
+    border-radius: 25px;
+    cursor: pointer;
+}
+
+#location {
+    width: 20vw;
+    padding: 5px;
+    border: none;
+    background: transparent;
+    border-right: 1px solid purple;
+}
+
+#budget {
+    width: 100px;
+    padding: 5px;
+    border: none;
+    background: transparent;
+    border-right: 1px solid purple;
+}
+
+option {
+    background: transparent;
+    cursor: pointer;
+}
+
+select {
+    padding: 5px;
+    border: none;
+    background: transparent;
+    cursor: pointer;
+    border-right: 1px solid purple;
+}
+
+#budget:hover,
+select:hover,
+#location:hover {
+    outline: none;
+}
+
+.search_head{
+    padding: 10px 20px;
+    background-color: #bc91d8;
+}
+
+
+.pro_a{
+    text-decoration: none;
+}
+
+
+.pro{
+    color: black;
+    display: flex;
+    justify-content: space-between;
+    padding: 30px;
+    margin: 20px;
+    background-color: #dec2f1;
+    box-shadow: 0px 0px 25px black;
+}
+
+.pro_img_img{
+    width: 250px;
+    height: 200px;
+}
+
+.pro_cont {
+    padding: 20px;
+}
+
+.pro_cont_sec{
+    padding: 10px;
+}
+
+.pro_cont_sub{
+    padding: 20px;
+    font-size: larger;
+}
+
+.pro_detail{
+    text-align: center;
+}
+
+.pro_cont_btn{
+    padding: 10px 15px;
+    margin: 10PX 0PX ;
+    font-size: 15px;
+    border-radius: 30px;
+    color: white;
+    background-color: #6E00BE;
+    border: none;
+}
+
+.pro_cont_sec_div{
+    padding: 20px 0px;
+}
+
+.no{
+    display: flex;
+    align-items: center;
+    padding: 50px;
+    /* margin: 50px; */
+    color: rgba(0, 0, 0, 0.795);
+}
+.conno{
+    padding: 50px;
+}
